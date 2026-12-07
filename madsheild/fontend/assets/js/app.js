@@ -78,7 +78,6 @@
     previousFocus = document.activeElement;
     selectedFiles = [];
     fileInput.value = '';
-    folderInput.value = '';
     element('uploadStepView').hidden = false;
     element('analyzingStepView').hidden = true;
     showSelection('default');
@@ -333,7 +332,6 @@
     maxBatchSize = capabilities.max_batch_size_bytes;
     allowedExtensions = capabilities.supported_extensions;
     fileInput.accept = allowedExtensions.join(',');
-    folderInput.accept = allowedExtensions.join(',');
     setText('supportedFilesText', `Supported files: ${formatExtensions(allowedExtensions)} · up to ${maxBatchFiles} files · ${formatSize(maxFileSize)} per file`);
     if (selectedFiles.length && !activeRequest) selectFiles(selectedFiles);
   }).catch(() => { /* The server also validates each upload. */ });
