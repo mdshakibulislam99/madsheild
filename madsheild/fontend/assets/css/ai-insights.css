@@ -55,7 +55,7 @@
 .browse-link {
   color: #7C3AED;
   cursor: pointer;
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 .file-status-box {
